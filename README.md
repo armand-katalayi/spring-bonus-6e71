@@ -1,93 +1,49 @@
-# Welcome to React Router + Cloudflare Workers!
+# Armand Katalayi Digital Studio
 
-![React Router Starter Template Preview](https://imagedelivery.net/wSMYJvS3Xw-n339CbDyDIA/bfdc2f85-e5c9-4c92-128b-3a6711249800/public)
+Site vitrine francophone du studio digital indépendant d'Armand Katalayi, basé à Kinshasa (RDC).
 
-<!-- dash-content-start -->
+## Stack
+- React 19 + React Router 7 + TypeScript
+- Astryx Design System : `@astryxdesign/core`, `@astryxdesign/theme-neutral`, `@stylexjs/stylex`
+- Tailwind CSS 4
+- Cloudflare Workers (configuration héritée du starter)
 
-A modern, production-ready template for building full-stack React applications using React Router.
+## Astryx Design
+Les feuilles de style Astryx sont importées dans `app/app.css` dans l'ordre recommandé : polices du thème, reset, styles des composants, puis tokens du thème. Le fournisseur `Theme` utilise `neutralTheme` dans `app/root.tsx`.
 
-## Features
-
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
-
-<!-- dash-content-end -->
-
-## Getting Started
-
-Outside of this repo, you can start a new project with this template using [C3](https://developers.cloudflare.com/pages/get-started/c3/) (the `create-cloudflare` CLI):
-
-```bash
-npm create cloudflare@latest -- --template=cloudflare/templates/spring-bonus-6e71
-```
-
-A live public deployment of this template is available at [https://spring-bonus-6e71.templates.workers.dev](https://spring-bonus-6e71.templates.workers.dev)
-
-### Installation
-
-Install the dependencies:
-
+Initialiser et consulter les guides Astryx :
 ```bash
 npm install
-```
-
-### Development
-
-Start the development server with HMR:
-
-```bash
-npm run dev
-```
-
-Your application will be available at `http://localhost:5173`.
-
-## Typegen
-
-Generate types for your Cloudflare bindings in `wrangler.json`:
-
-```sh
-npm run typegen
-```
-
-## Building for Production
-
-Create a production build:
-
-```bash
+npm run astryx -- init
+npm run astryx -- component Button
 npm run build
-```
+``
 
-## Deployment
+La version du CLI est alignée sur celle de Core. Les composants et modèles doivent être consultés avec le CLI Astryx avant d'étendre l'interface.
 
-If you don't have a Cloudflare account, [create one here](https://dash.cloudflare.com/sign-up)! Go to your [Workers dashboard](https://dash.cloudflare.com/?to=%2F%3Aaccount%2Fworkers-and-pages) to see your [free custom Cloudflare Workers subdomain](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/) on `*.workers.dev`.
+## Lancer en local
+```bash
+npm install
+npm run dev
+``
 
-Once that's done, you can deploy your app:
+## Contenu et contacts
+- Nom public : Armand Katalayi Digital Studio
+- Base : Kinshasa, RDC
+- WhatsApp : +243 995 84 71 63
+- E-mail : armandkatalayi1@gmail.com
+- Instagram : @armand_katalayi
+- YouTube : @armand-katalayi
+- TikTok : @armand_katalayi
 
-```sh
-npm run deploy
-```
+Le formulaire de contact prépare un message et ouvre WhatsApp. Il ne stocke aucune donnée et ne prétend pas envoyer un formulaire vers un serveur.
 
-To deploy a preview URL:
+## À compléter avant publication
+- Remplacer les cartes de présentation par des réalisations réelles et autorisées.
+- Ajouter des visuels réels et des descriptions de projets vérifiables.
+- Vérifier les coordonnées, liens sociaux et textes avec le propriétaire.
+- Générer/valider le fichier de verrouillage npm après installation des nouvelles dépendances.
+- Effectuer les contrôles de build, typecheck, accessibilité et affichage multi-écrans.
+- Configurer un domaine personnalisé et les paramètres d'hébergement si souhaité.
 
-```sh
-npx wrangler versions upload
-```
-
-You can then promote a version to production after verification or roll it out progressively.
-
-```sh
-npx wrangler versions deploy
-```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
-
----
-
-Built with ❤️ using React Router.
+Aucun témoignage, logo client, résultat chiffré, adresse physique ou distinction n'est inventé dans cette version.

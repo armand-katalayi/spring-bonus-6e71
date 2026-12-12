@@ -1,0 +1,36 @@
+name: Verify Digital Studio
+
+on:
+  push:
+    branches:
+      - feat/armand-digital-studio
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install dependencies and refresh lockfile
+        run: npm install --no-audit --no-fund
+      - name: Commit refreshed lockfile when needed
+        run: |
+          if ! git diff --quiet -- package-lock.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add package-lock.json
+            git commit -m "chore: refresh Astryx dependency lockfile"
+            git push
+          fi
+      - name: Build production bundle
+        run: npm run build
+      - name: TypeScript validation
+        run: npm run typecheck
