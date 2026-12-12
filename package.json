@@ -1,28 +1,21 @@
 {
-  "name": "spring-bonus-6e71",
-  "description": "Build a full-stack web application with React Router 7.",
-  "cloudflare": {
-    "label": "React Router Framework Starter",
-    "products": [
-      "Workers"
-    ],
-    "categories": [
-      "storage"
-    ],
-    "icon_urls": [
-      "https://imagedelivery.net/wSMYJvS3Xw-n339CbDyDIA/5ca0ca32-e897-4699-d4c1-6b680512f000/public"
-    ],
-    "preview_image_url": "https://imagedelivery.net/wSMYJvS3Xw-n339CbDyDIA/bfdc2f85-e5c9-4c92-128b-3a6711249800/public"
-  },
+  "name": "armand-katalayi-digital-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site vitrine professionnel d'Armand Katalayi Digital Studio — Kinshasa",
   "dependencies": {
+    "@astryxdesign/core": "0.7.23",
+    "@astryxdesign/theme-neutral": "0.7.23",
     "@react-router/node": "7.2.0",
     "@react-router/serve": "7.2.0",
+    "@stylexjs/stylex": "^0.15.3",
     "isbot": "5.1.17",
     "react": "19.0.0",
     "react-dom": "19.0.0",
     "react-router": "7.2.0"
   },
   "devDependencies": {
+    "@astryxdesign/cli": "0.7.23",
     "@cloudflare/workers-types": "^4.20250204.0",
     "@react-router/dev": "7.2.0",
     "@tailwindcss/vite": "4.0.0",
@@ -36,6 +29,7 @@
     "wrangler": "3.107.3"
   },
   "scripts": {
+    "astryx": "node node_modules/@astryxdesign/cli/clients/cli/bin/astryx.mjs",
     "build": "react-router build",
     "deploy": "npm run build && wrangler deploy",
     "dev": "react-router dev",
